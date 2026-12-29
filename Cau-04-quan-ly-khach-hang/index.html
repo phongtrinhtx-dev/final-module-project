@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Câu 4 - Quản lý khách hàng Bất động sản</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        form {
+            max-width: 400px;
+            margin-bottom: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 10px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 4px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 6px;
+            box-sizing: border-box;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f4f4f4;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Câu 4: Quản lý Khách hàng Bất động sản</h2>
+
+    <!-- Form thêm mới khách hàng -->
+    <form id="customerForm">
+        <div class="form-group">
+            <label for="customerId">Mã khách hàng:</label>
+            <input type="text" id="customerId" placeholder="VD: KH001" required>
+        </div>
+        <div class="form-group">
+            <label for="customerName">Tên khách hàng:</label>
+            <input type="text" id="customerName" placeholder="VD: Nguyễn Văn A" required>
+        </div>
+        <div class="form-group">
+            <label for="customerPhone">Số điện thoại:</label>
+            <input type="tel" id="customerPhone" placeholder="VD: 0912345678" required>
+        </div>
+        <div class="form-group">
+            <label for="customerAddress">Địa chỉ:</label>
+            <input type="text" id="customerAddress" placeholder="VD: Hà Nội" required>
+        </div>
+        <div class="form-group">
+            <label for="customerEmail">Email:</label>
+            <input type="email" id="customerEmail" placeholder="VD: nguyenvana@gmail.com" required>
+        </div>
+        <button type="submit">Thêm khách hàng</button>
+    </form>
+
+    <!-- Bảng hiển thị danh sách khách hàng -->
+    <h3>Danh sách khách hàng</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Mã KH</th>
+                <th>Tên khách hàng</th>
+                <th>Số điện thoại</th>
+                <th>Địa chỉ</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody id="customerTableBody"></tbody>
+    </table>
+
+    <!-- Nhúng file JavaScript xử lý logic -->
+    <script src="main.js"></script>
+</body>
+
+</html>
